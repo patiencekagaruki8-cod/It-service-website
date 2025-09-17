@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>It-service-website</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Information Technology</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get a Quote</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h1>We build smart, secure technology solutions</h1>
+        <p>We are a group of IT professionals delivering web, mobile, security and consulting services to help businesses grow.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#services">Our Services</a>
+          <a class="btn ghost" href="#contact">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <section id="services" class="services container">
+      <h2>Our Services</h2>
+      <p class="lead">Comprehensive tech services tailored to your needs.</p>
+
+      <div class="service-grid">
+        <article class="service">
+          <h3>Web Development</h3>
+          <p>Responsive websites, e-commerce, and CMS solutions that scale with your business.</p>
+        </article>
+
+        <article class="service">
+          <h3>Mobile Apps</h3>
+          <p>Native and cross-platform mobile applications for Android and iOS.</p>
+        </article>
+
+
+
+        <article class="service">
+          <h3>Cybersecurity</h3>
+          <p>Risk assessments, penetration testing, and security hardening to protect your data.</p>
+        </article>
+
+
+
+        <article class="service">
+          <h3>IT Support & Maintenance</h3>
+          <p>Reliable hardware & software support, backups, and performance monitoring.</p>
+        </article>
+
+
+
+        <article class="service">
+          <h3>Cloud & DevOps</h3>
+          <p>Cloud architecture, migrations, CI/CD pipelines and infrastructure automation.</p>
+        </article>
+
+
+
+
+        <article class="service">
+          <h3>Consulting</h3>
+          <p>Technology strategy, digital transformation roadmaps, and project planning.</p>
+        </article>
+      </div>
+    </section>
+
+
+
+
+    <section id="about" class="about container">
+      <h2>About Us</h2>
+      <p>We are a tight-knit team of developers, designers, and IT specialists focused on delivering practical, secure, and user-friendly solutions. Our approach combines industry best practices with a hands-on attitude.</p>
+
+      <div class="team">
+        <div class="team-member">
+          <strong>Patience Kagaruki</strong>
+          <span>Lead Developer</span>
+        </div>
+
+        <div class="team-member">
+          <strong>  Tonny Ezekiel & Mariamu Ngalaba</strong>
+          <span>Grafics & designers</span>
+        </div>
+
+        
+        <div class="team-member">
+          <strong>  Hussen Kandi</strong>
+          <span>IT Support & Maintenance</span>
+        </div>
+
+        <div class="team-member">
+          <strong>Erick Tanganyika</strong>
+          <span>Security Analyst</span>
+        </div>
+      </div>
+    </section>
+    
+
+
+    <section id="contact" class="contact container">
+  <h2>Contact Us</h2>
+  <p>Ready to start? Reach us through the numbers below or send us a quick message.</p>
+
+  <div class="contact-info">
+    <p><strong>Phone (Support):</strong> <a href="tel:+254712345678">+255 66 768 219</a></p>
+    <p><strong>Phone (Sales):</strong> <a href="tel:+254798765432">+254 798 765 432</a></p>
+    <p><strong>Email:</strong> <a href="mailto:info@itgroup.com">info@itgroup.com</a></p>
+  </div>
+
+
+
+  <form class="contact-form" action="https://formspree.io/f/{form_id}" method="post" >    
+    <label>
+      <span>Name</span>
+      <input type="text" name="name" required />
+    </label>
+
+    <label>
+      <span>Email</span>
+      <input type="email" name="email" required />
+    </label>
+
+    <label>
+      <span>Message</span>
+      <textarea name="message" rows="5" required></textarea>
+    </label>
+
+    <div class="form-actions">
+      <button type="submit" class="btn">Submit</button>
+     
+    </div>
+</section>
+
+
+
+
+
+
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Information Technology Group. All rights reserved.</p>
+      <p class="small">Follow us: <a href="https//www.facebook.com//Patience Kagaruki" aria-label="facebook">facebook</a> ·
+         <a href="https//www.youTube.com//Patience Kagaruki" aria-label="youTube">youTube</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // Insert current year automatically
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
